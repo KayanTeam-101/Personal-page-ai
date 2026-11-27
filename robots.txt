@@ -1,0 +1,3 @@
+# Demo site: enable indexing only after real details and domain are configured.
+User-agent: *
+Disallow: /
